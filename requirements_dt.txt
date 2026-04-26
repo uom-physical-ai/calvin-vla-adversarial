@@ -1,0 +1,10 @@
+# DeepThinkVLA environment
+# torch installed separately (CUDA 12.4 wheel):
+#   pip install torch==2.6.0+cu124 torchvision==0.21.0+cu124 torchaudio==2.6.0+cu124 \
+#       --index-url https://download.pytorch.org/whl/cu124
+accelerate==1.13.0
+huggingface_hub==1.11.0
+numpy==2.4.3
+peft==0.19.1
+pillow==12.1.1
+transformers==5.5.4

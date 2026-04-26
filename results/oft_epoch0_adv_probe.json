@@ -1,0 +1,37 @@
+{
+  "model": "oft",
+  "checkpoint": "/data/scratch/projects/punim2198/tonytrinh/calvin_workspace/ckpts/oft/step25212",
+  "n_samples": 300,
+  "sigmas": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "action_head_trained_from_scratch": false,
+  "summary": {
+    "sigma_0.05": {
+      "mean_RAS": 0.11834126884272943,
+      "median_RAS": 0.026933995075523853,
+      "p95_RAS": 0.7053565055131921,
+      "std_RAS": 0.28474348803107064,
+      "mean_RS": 0.2483684747045239,
+      "median_RS": 0.20225661247968674
+    },
+    "sigma_0.10": {
+      "mean_RAS": 0.22110632295409838,
+      "median_RAS": 0.06018579378724098,
+      "p95_RAS": 1.2795196950435639,
+      "std_RAS": 0.3965671560578125,
+      "mean_RS": 0.44873100372652214,
+      "median_RS": 0.38375429809093475
+    },
+    "sigma_0.20": {
+      "mean_RAS": 0.3587612950367232,
+      "median_RAS": 0.15626873821020126,
+      "p95_RAS": 1.507081609964371,
+      "std_RAS": 0.45074042123259406,
+      "mean_RS": 0.669901197552681,
+      "median_RS": 0.5986811220645905
+    }
+  }
+}

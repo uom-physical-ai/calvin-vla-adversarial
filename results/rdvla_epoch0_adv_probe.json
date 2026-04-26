@@ -1,0 +1,38 @@
+{
+  "model": "rdvla",
+  "checkpoint": "/data/scratch/projects/punim2198/tonytrinh/calvin_workspace/ckpts/rdvla/step16151",
+  "k_iters": 8,
+  "n_samples": 300,
+  "sigmas": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "rec_core_from_checkpoint": true,
+  "summary": {
+    "sigma_0.05": {
+      "mean_RAS": 0.015765306573399963,
+      "median_RAS": 0.0055150066036731005,
+      "p95_RAS": 0.08099752627313142,
+      "std_RAS": 0.03459641662129897,
+      "mean_RS": 0.035438150732467574,
+      "median_RS": 0.03540913760662079
+    },
+    "sigma_0.10": {
+      "mean_RAS": 0.0272096062079072,
+      "median_RAS": 0.009819971397519112,
+      "p95_RAS": 0.16114838868379597,
+      "std_RAS": 0.05622736901114925,
+      "mean_RS": 0.06286592928071817,
+      "median_RS": 0.062019992619752884
+    },
+    "sigma_0.20": {
+      "mean_RAS": 0.06733236125515153,
+      "median_RAS": 0.020685740746557713,
+      "p95_RAS": 0.29689621478319167,
+      "std_RAS": 0.15558384467086459,
+      "mean_RS": 0.12268835902214051,
+      "median_RS": 0.1216944046318531
+    }
+  }
+}

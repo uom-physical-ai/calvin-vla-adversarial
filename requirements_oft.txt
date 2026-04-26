@@ -1,0 +1,12 @@
+# OFT + RD-VLA environment
+# torch, torchvision, torchaudio installed separately (CUDA 12.4 wheel):
+#   pip install torch==2.6.0+cu124 torchvision==0.21.0+cu124 torchaudio==2.6.0+cu124 \
+#       --index-url https://download.pytorch.org/whl/cu124
+# transformers uses the openvla-oft fork:
+#   pip install git+https://github.com/moojink/transformers-openvla-oft.git@bc339d9ad707454c0c115970db43c260067c61ab
+accelerate==1.13.0
+huggingface_hub==0.36.2
+numpy==2.4.4
+opencv-python-headless==4.13.0.92
+peft==0.11.1
+pillow==12.2.0
